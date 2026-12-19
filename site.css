@@ -1,0 +1,28 @@
+* { box-sizing: border-box }
+body { margin: 0; color: #11383c; font: 16px/1.75 system-ui,"Microsoft YaHei",sans-serif; background: #f7faf7; }
+#en { max-width: 1180px; margin: auto; padding: 28px 5vw 42px; }
+[lang=en], #en:target .cn, #en:has(#policies-en:target) .cn { display: none; }
+#en:target [lang=en], #en:has(#policies-en:target) [lang=en] { display: block; }
+header, header strong, footer, nav, .eyebrow { display: flex; align-items: center; gap: 18px; }
+header { justify-content: space-between; }
+header strong { gap: 6px; font-size: 20px; margin-left: -6px; }
+b, a { color: #156573; text-underline-offset: 5px; }
+nav, footer { font-size: 14px; }
+.hero { display: grid; grid-template-columns: 1fr 1fr; gap: 5vw; align-items: center; padding: 72px 0; }
+.eyebrow { font-size: 14px; font-weight: 600; gap: 9px; letter-spacing: .02em; }
+i { width: 9px; height: 9px; background: #249681; border-radius: 100%; }
+h1 { font-size: clamp(38px,5.5vw,74px); line-height: 1.2; margin: 20px 0; letter-spacing: -.05em; }
+[lang=en] h1 { font-size: clamp(32px,4.6vw,61px); }
+em { font-style: normal; color: #177465; }
+p, aside { color: #44605f; margin: 0; }
+.action { display: inline-block; margin-top: 28px; padding: 13px 24px; text-decoration: none; font-weight: 600; border-radius: 12px; background: #155d63; color: white; }
+.action:hover { background: #0b4147; }
+.preview { display: grid; place-items: center; padding: 52px 32px; background: radial-gradient(ellipse at top left,#eff7d5,transparent 65%),#c9ede6; border-radius: 36px; }
+.preview img { width: min(100%,400px); border-radius: 15px; box-shadow: 0 24px 52px #133e4126; }
+.grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 4vw; padding: 36px 0 52px; border-block: 1px solid #caddd7; }
+small { font-weight: 700; color: #247063; }
+h2 { font-size: 19px; line-height: 1.4; margin: 10px 0; }
+.grid p { font-size: 15px; }
+footer { margin-top: 25px; flex-wrap: wrap; }
+aside { font-size: 13px; margin-top: 8px; }
+@media(max-width:760px) { .hero, .grid { grid-template-columns: 1fr; gap: 28px; } .hero { padding: 40px 0; } .preview { padding: 24px 16px; } .grid { padding: 28px 0; } h1 { font-size: 46px; } header strong { font-size: 17px; } header, nav { gap: 9px; } }

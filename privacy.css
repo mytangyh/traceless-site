@@ -1,0 +1,14 @@
+:root { color-scheme: light; font-family: system-ui, "Microsoft YaHei", sans-serif; color: #173e42; background: #f4f8f6; }
+body { margin: 0; }
+main { max-width: 720px; padding: 24px clamp(20px, 5vw, 56px) 60px; margin: 28px auto; background: white; border: 1px solid #dce7e4; border-radius: 20px; }
+nav, nav a { display: flex; align-items: center; gap: 10px; }
+nav { justify-content: space-between; border-bottom: 1px solid #e2ece8; padding-bottom: 16px; }
+a { color: #176674; text-underline-offset: 4px; }
+nav a:first-child { text-decoration: none; font-size: 19px; font-weight: 700; }
+h1 { margin: 32px 0 6px; font-size: clamp(26px, 4vw, 36px); letter-spacing: -.03em; }
+h2 { font-size: 18px; margin: 28px 0 6px; }
+p { font-size: 15px; color: #385858; line-height: 1.8; margin: 6px 0 14px; overflow-wrap: anywhere; }
+h1+p { color: #557773; font-size: 14px; }
+section[lang=en], body:has(#en:target) section[lang=zh-CN] { display: none; }
+body:has(#en:target) section[lang=en] { display: block; }
+@media(max-width: 620px) { main { border: 0; margin: 0; border-radius: 0; } }

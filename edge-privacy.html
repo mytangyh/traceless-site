@@ -2,6 +2,8 @@
 <html lang="zh-CN">
   <head>
     <meta charset="utf-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+    <meta name="referrer" content="no-referrer">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>隐迹 · TraceLess Edge Privacy</title>
     <link rel="stylesheet" href="privacy.css">
@@ -23,7 +25,7 @@
         <p>在结果页展开记录可查看或调整所选网址。在设置中可查看并移除站点、修改或清空关键词。始终保留会跳过该站点及子域名，不删除历史。清理并记住会让已成功处理的站点及子域名在以后检查时默认选中。每次清理仍需你确认。</p>
         <p>确认清理会删除所选网址的全部访问记录，包括检查后新增的访问，无法撤销。浏览器自身的历史同步可能影响登录同一账号的其他设备。隐迹不控制浏览器同步。可停止检查、清除结果、停用或卸载扩展。卸载无法恢复已删除的历史。</p>
         <h2>联网和第三方</h2>
-        <p>扩展不向开发者或任何第三方上传、出售或共享浏览历史、规则或操作数据。不联网下载规则，不含广告、遥测或分析服务。独立官网由 GitHub Pages 托管，主动访问官网时托管服务可能处理 IP 地址等常规请求信息，扩展不会向官网发送历史。</p>
+        <p>扩展不向开发者或任何第三方上传、出售或共享浏览历史、规则或操作数据。不联网下载规则，不含广告、遥测或分析服务。独立官网由 GitHub Pages 托管、Cloudflare 分发。主动访问官网时，这些服务可能处理 IP 地址等常规请求信息，扩展不会向官网发送历史。</p>
         <h2>联系与变更</h2>
         <p>发布者为 mytangyh。可在 GitHub 的 <a href="https://github.com/mytangyh/traceless-site/issues">mytangyh/traceless-site</a> 仓库通过 Issues 提交一般问题。反馈公开可见，请勿提交浏览记录、个人信息或含隐私的截图。若数据处理方式改变，将更新本政策和扩展内告知。</p>
       </section>
@@ -41,7 +43,7 @@
         <p>Reveal results to inspect and change selected URLs. Use Settings to inspect or remove sites and edit or clear keywords. Always keep excludes a site and its subdomains without deleting history. Clear and remember preselects successfully cleared sites and their subdomains on future scans. Each cleanup still requires confirmation.</p>
         <p>Clearing permanently deletes all visits to selected URLs, including new visits since the scan. Browser history sync may affect other signed-in devices. TraceLess does not control sync. You may stop a scan, clear results, disable or uninstall the extension. Uninstalling cannot restore deleted history.</p>
         <h2>Network and third parties</h2>
-        <p>The extension never uploads, sells or shares history, rules or actions with the developer or anyone else. It downloads no rules and has no ads, telemetry or analytics. The separate website uses GitHub Pages. Its host may process normal request information such as your IP address when you visit. The extension sends no history to the website.</p>
+        <p>The extension never uploads, sells or shares history, rules or actions with the developer or anyone else. It downloads no rules and has no ads, telemetry or analytics. The separate website uses GitHub Pages and Cloudflare. They may process normal request information such as your IP address when you visit. The extension sends no history to the website.</p>
         <h2>Contact and changes</h2>
         <p>Published by mytangyh. Use Issues in the <a href="https://github.com/mytangyh/traceless-site/issues">mytangyh/traceless-site</a> repository on GitHub for general support. Posts are public. Do not submit browsing records, personal details or sensitive screenshots. Changes to data handling will be reflected in this policy and the notice in the extension.</p>
       </section>
